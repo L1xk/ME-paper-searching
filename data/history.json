@@ -1218,6 +1218,96 @@
       "title": "Rational Crystal Contact Engineering for Programmable Self‐Assembled Protein Architectures",
       "first_author": "Mantas Liutkus",
       "doi": "10.1002/anie.202516635"
+    },
+    "doi:10.1016/j.ymben.2026.102580": {
+      "issue_date": "2026-11-30",
+      "title": "Engineering chloramphenicol O-acetyltransferase for de novo tributyrin biosynthesis and AtoDA-coupled short-chain glycerol triester production in Escherichia coli.",
+      "first_author": "Yan Wang",
+      "doi": "10.1016/j.ymben.2026.102580"
+    },
+    "doi:10.1016/j.biortech.2026.136348": {
+      "issue_date": "2026-11-30",
+      "title": "Rewiring the pentose phosphate pathway and xylose metabolism enables high-level mycosporine-glycine production in Corynebacterium glutamicum.",
+      "first_author": "Xinyi Chen",
+      "doi": "10.1016/j.biortech.2026.136348"
+    },
+    "doi:10.1016/j.biortech.2026.136341": {
+      "issue_date": "2026-11-30",
+      "title": "Multi-strategy engineering boosting soluble expression of PET hydrolase in E. coli.",
+      "first_author": "Mian Wu",
+      "doi": "10.1016/j.biortech.2026.136341"
+    },
+    "doi:10.1016/j.ymben.2026.102599": {
+      "issue_date": "2026-11-30",
+      "title": "Anaerobic fermentation by engineered Escherichia coli: engineering principles, representative cases and industrial applications.",
+      "first_author": "Pingping Liu",
+      "doi": "10.1016/j.ymben.2026.102599"
+    },
+    "doi:10.1021/jacs.6c18755": {
+      "issue_date": "2026-11-30",
+      "title": "Decyanation, Dioxygenation, and Oxidative Ring Contraction Catalyzed by the DUF4243 Oxidase OzmD Rely on Ferric Oxygen Activation.",
+      "first_author": "Daan Ren",
+      "doi": "10.1021/jacs.6c18755"
+    },
+    "doi:10.1021/jacs.6c13540": {
+      "issue_date": "2026-11-30",
+      "title": "Interfacial Electric Field Dynamically Confined Enzyme Self-Adaptation in Covalent Organic Framework Heterojunctions for Photoenzymatic Catalysis.",
+      "first_author": "Jinde Cai",
+      "doi": "10.1021/jacs.6c13540"
+    },
+    "doi:10.1016/j.biotechadv.2026.109104": {
+      "issue_date": "2026-11-30",
+      "title": "Sustainable strategies for converting methane into commodities and high-value products using methanotrophs.",
+      "first_author": "Raquel Herrero-Lobo",
+      "doi": "10.1016/j.biotechadv.2026.109104"
+    },
+    "doi:10.1021/acs.jafc.6c12828": {
+      "issue_date": "2026-11-30",
+      "title": "Protein Engineering and Metabolic Pathway Optimization for Efficient Production of 3-Fucosyllactose in Escherichia coli",
+      "first_author": "Shanquan Liang",
+      "doi": "10.1021/acs.jafc.6c12828"
+    },
+    "doi:10.1021/acssynbio.6c00531": {
+      "issue_date": "2026-11-30",
+      "title": "Enzyme-Constrained Model ecCZ870 and ecFB Workflow Empower Rational Metabolic Engineering of Corynebacterium glutamicum",
+      "first_author": "Xinyu Zhang",
+      "doi": "10.1021/acssynbio.6c00531"
+    },
+    "doi:10.1002/advs.78685": {
+      "issue_date": "2026-11-30",
+      "title": "EvoSeq: A Eukaryotic Sequence-Function Profiling Platform for AI-Guided Engineering of Genome-Editing Enzymes.",
+      "first_author": "Jiaqi Shen",
+      "doi": "10.1002/advs.78685"
+    },
+    "doi:10.1021/acs.jafc.6c13632": {
+      "issue_date": "2026-11-30",
+      "title": "Advances in Cystathionine β-Lyase-Catalyzed Synthesis of Thiosulfinates: Enzyme Resource Mining, Catalytic Mechanism, and Structure-Guided Molecular Engineering.",
+      "first_author": "Yuanxiang Liu",
+      "doi": "10.1021/acs.jafc.6c13632"
+    },
+    "doi:10.3390/microorganisms14112657": {
+      "issue_date": "2026-11-30",
+      "title": "Mining, Systematic Characterization, and Optimization of Key Elements for Marine-Derived GDP-L-Fucose Biosynthesis.",
+      "first_author": "Lin M",
+      "doi": "10.3390/microorganisms14112657"
+    },
+    "doi:10.1016/j.synbio.2026.09.005": {
+      "issue_date": "2026-11-30",
+      "title": "A biosynthetic paradox implicating dynamic zeaxanthin biosynthesis at the ER-LD interface.",
+      "first_author": "Sun L",
+      "doi": "10.1016/j.synbio.2026.09.005"
+    },
+    "doi:10.13345/j.cjb.260163": {
+      "issue_date": "2026-11-30",
+      "title": "[Impacts of sulfur limitation on carbon flux and proteome resource allocation in",
+      "first_author": "Jing Yang",
+      "doi": "10.13345/j.cjb.260163"
+    },
+    "doi:10.1002/advs.78947": {
+      "issue_date": "2026-11-30",
+      "title": "Hsp20-Promoted Protective Protein Aggregation Drives Stress Tolerance Heterogeneity in Bacteria.",
+      "first_author": "Li Lin",
+      "doi": "10.1002/advs.78947"
     }
   }
 }

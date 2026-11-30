@@ -29,11 +29,11 @@
       "model": "deepseek-v4-flash"
     },
     "2026-11": {
-      "prompt_tokens": 692216,
-      "completion_tokens": 123004,
-      "calls": 457,
-      "attempts": 457,
-      "estimated_cny": 0.938224,
+      "prompt_tokens": 877412,
+      "completion_tokens": 154540,
+      "calls": 572,
+      "attempts": 572,
+      "estimated_cny": 1.186492,
       "unconfirmed_cny": 0.0,
       "model": "deepseek-v4-flash"
     }

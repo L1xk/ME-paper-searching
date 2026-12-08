@@ -1,16 +1,14 @@
 {
   "version": 1,
   "last_check": {
-    "checked_at": "2026-12-07T20:45:51.856259+08:00",
-    "issue_date": "2026-12-07",
+    "checked_at": "2026-12-08T21:41:57.265569+08:00",
+    "issue_date": "2026-12-08",
     "period": "2026-W50",
     "mode": "production",
-    "outcome": "sent",
+    "outcome": "already_delivered",
     "trigger": "schedule",
-    "run_id": "47817085387",
-    "formal_count": 14,
-    "review_count": 3,
-    "budget_cny": 0.235634
+    "run_id": "48072952245",
+    "lock_source": "delivery_state"
   },
   "last_success": {
     "checked_at": "2026-12-07T20:45:51.856259+08:00",

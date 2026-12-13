@@ -153,6 +153,15 @@
       "review_count": 3,
       "subject": "ME × Protein 周报 | 2026-12-07 | 精选 14 篇",
       "source": "smtp"
+    },
+    "2026-W51": {
+      "status": "sent",
+      "issue_date": "2026-12-14",
+      "sent_at": "2026-12-14T01:13:32.842112+08:00",
+      "formal_count": 15,
+      "review_count": 3,
+      "subject": "ME × Protein 周报 | 2026-12-14 | 精选 15 篇",
+      "source": "smtp"
     }
   }
 }

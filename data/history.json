@@ -1392,6 +1392,96 @@
       "title": "A synthetic biology tool that utilizes β-estradiol to enable tight and tunable gene expression in aspergilli with a wide dynamic range.",
       "first_author": "Masaki Yokoyama",
       "doi": "10.1186/s40694-026-00230-2"
+    },
+    "doi:10.1016/j.biortech.2026.136470": {
+      "issue_date": "2026-12-14",
+      "title": "Thermal proteome profiling guided enhanced menaquinone-7 production in Yarrowia lipolytica.",
+      "first_author": "Wenjia Wang",
+      "doi": "10.1016/j.biortech.2026.136470"
+    },
+    "doi:10.1016/j.biortech.2026.136440": {
+      "issue_date": "2026-12-14",
+      "title": "Multi-level metabolic engineering and enzyme remodeling enables high-efficiency de novo biosynthesis of icariin in Yarrowia lipolytica.",
+      "first_author": "Xin Wang",
+      "doi": "10.1016/j.biortech.2026.136440"
+    },
+    "doi:10.1016/j.biortech.2026.136421": {
+      "issue_date": "2026-12-14",
+      "title": "Scale-down bioreactors and multi-omic analyses identify control points for robust Yarrowia lipolytica citrate production under oxygen oscillations.",
+      "first_author": "Jeffrey J Czajka",
+      "doi": "10.1016/j.biortech.2026.136421"
+    },
+    "doi:10.1016/j.biortech.2026.136441": {
+      "issue_date": "2026-12-14",
+      "title": "High-level extracellular production of bioactive ginseng peptide GPA6 in Bacillus subtilis through combinatorial fine-tuning and genome engineering.",
+      "first_author": "Yunfang Gao",
+      "doi": "10.1016/j.biortech.2026.136441"
+    },
+    "doi:10.1093/jxb/erag249": {
+      "issue_date": "2026-12-14",
+      "title": "Engineering an Escherichia coli-Saccharomyces cerevisiae consortium for 2-phenylethyl glucosinolate biosynthesis.",
+      "first_author": "Wajn WT",
+      "doi": "10.1093/jxb/erag249"
+    },
+    "doi:10.1016/j.biortech.2026.136488": {
+      "issue_date": "2026-12-14",
+      "title": "Semi-rational design to enhance the catalytic activity of 2,3-DHBD_Ao for the synthesis of 2-hydroxyterephthalic acid.",
+      "first_author": "Jia Yin",
+      "doi": "10.1016/j.biortech.2026.136488"
+    },
+    "doi:10.1016/j.biortech.2026.136484": {
+      "issue_date": "2026-12-14",
+      "title": "In-situ multi-enzyme hydrolysis to extract nitrogenous dissolved organic matters from waste activated sludge as regulatory substrate for microbial lipids production.",
+      "first_author": "Yiming Yan",
+      "doi": "10.1016/j.biortech.2026.136484"
+    },
+    "doi:10.1021/acs.jafc.6c16870": {
+      "issue_date": "2026-12-14",
+      "title": "Structure-Guided Combinatorial Redesign of the Catalytic Pocket in Inositol 1-Phosphate Synthase for Efficient Inositol Biosynthesis.",
+      "first_author": "Xirong Liu",
+      "doi": "10.1021/acs.jafc.6c16870"
+    },
+    "doi:10.1021/acs.jafc.6c13251": {
+      "issue_date": "2026-12-14",
+      "title": "Computer-Guided Mining and Active-Pocket-Distal-Site Engineering of a Xylose Reductase for Enhanced D-Galactose Reduction toward D-Tagatose Biosynthesis.",
+      "first_author": "Lianrui Liu",
+      "doi": "10.1021/acs.jafc.6c13251"
+    },
+    "doi:10.1021/acscatal.6c07161": {
+      "issue_date": "2026-12-14",
+      "title": "Pathway Partitioning in a PLP-Dependent Enzyme Enables Deaminative Cγ-C Bond Formation.",
+      "first_author": "Weiwei Chai",
+      "doi": "10.1021/acscatal.6c07161"
+    },
+    "doi:10.1016/j.synbio.2026.11.005": {
+      "issue_date": "2026-12-14",
+      "title": "Integrated metabolic and enzyme engineering for high-level production of ergothioneine from xylose in <i>Bacillus amyloliquefaciens</i>.",
+      "first_author": "Zhao Z",
+      "doi": "10.1016/j.synbio.2026.11.005"
+    },
+    "doi:10.1016/j.copbio.2026.103601": {
+      "issue_date": "2026-12-14",
+      "title": "Coupled electrocatalytic-biocatalytic strategies for CO",
+      "first_author": "Jianming Liu",
+      "doi": "10.1016/j.copbio.2026.103601"
+    },
+    "doi:10.1021/acssynbio.6c00351": {
+      "issue_date": "2026-12-14",
+      "title": "Development of Novel Artificial Promoters in Saccharomyces Cerevisiae and Their Application in 7-Dehydrocholesterol Production.",
+      "first_author": "Xiaojing Guo",
+      "doi": "10.1021/acssynbio.6c00351"
+    },
+    "doi:10.3389/fbioe.2026.1887860": {
+      "issue_date": "2026-12-14",
+      "title": "Push-pull-block framework for lycopene biosynthesis: a comprehensive review of metabolic engineering strategies in <i>Saccharomyces cerevisiae</i>.",
+      "first_author": "Garaad FD",
+      "doi": "10.3389/fbioe.2026.1887860"
+    },
+    "doi:10.1016/j.biotechadv.2026.109135": {
+      "issue_date": "2026-12-14",
+      "title": "Energy transduction framworks for in vitro ATP regeneration: from biochemical to electrochemical systems.",
+      "first_author": "Lijing Chang",
+      "doi": "10.1016/j.biotechadv.2026.109135"
     }
   }
 }

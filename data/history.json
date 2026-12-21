@@ -1482,6 +1482,96 @@
       "title": "Energy transduction framworks for in vitro ATP regeneration: from biochemical to electrochemical systems.",
       "first_author": "Lijing Chang",
       "doi": "10.1016/j.biotechadv.2026.109135"
+    },
+    "doi:10.1002/anie.9130753": {
+      "issue_date": "2026-12-21",
+      "title": "Quadruple Homologation of Leucine Directs Cyclopeptide Biosynthesis in a Fungal Mycoparasite.",
+      "first_author": "Robin Sonnabend",
+      "doi": "10.1002/anie.9130753"
+    },
+    "doi:10.1016/j.biortech.2026.136493": {
+      "issue_date": "2026-12-21",
+      "title": "Metabolic engineering of Escherichia coli for recombinant biosynthesis of mussel foot protein Mfp151 as a multi-substrate adhesive.",
+      "first_author": "Quanfei Li",
+      "doi": "10.1016/j.biortech.2026.136493"
+    },
+    "doi:10.1016/j.biortech.2026.136492": {
+      "issue_date": "2026-12-21",
+      "title": "Multi-module metabolic engineering of Escherichia coli for efficient 3-fucosyllactose production from lactose.",
+      "first_author": "Ruoyu Jia",
+      "doi": "10.1016/j.biortech.2026.136492"
+    },
+    "doi:10.1016/j.ymben.2026.102601": {
+      "issue_date": "2026-12-21",
+      "title": "DASH: A genome-wide hypermutation system that enhances the evolvability of Yarrowia lipolytica.",
+      "first_author": "Yaru Chen",
+      "doi": "10.1016/j.ymben.2026.102601"
+    },
+    "doi:10.1021/jacs.6c17969": {
+      "issue_date": "2026-12-21",
+      "title": "Regioselective Biosynthesis of Oligoamides as Precursors for Sequence-Controlled Copolyamides.",
+      "first_author": "Liangyu Qian",
+      "doi": "10.1021/jacs.6c17969"
+    },
+    "doi:10.1021/acs.jafc.6c12007": {
+      "issue_date": "2026-12-21",
+      "title": "Distinct Bioconversion of Agricultural Straws into Protein-Enriched Animal Feed via Pleurotus spp. Solid-State Fermentation.",
+      "first_author": "Yasi Zhou",
+      "doi": "10.1021/acs.jafc.6c12007"
+    },
+    "doi:10.1002/bit.70466": {
+      "issue_date": "2026-12-21",
+      "title": "Genome-Scale Metabolic Models Identify Metabolic Bottlenecks in Production of Recombinant Proteins by Komagataella phaffii.",
+      "first_author": "Raghav Acharya",
+      "doi": "10.1002/bit.70466"
+    },
+    "doi:10.1126/sciadv.aei4014": {
+      "issue_date": "2026-12-21",
+      "title": "A single residue modulates catalytic mode switching between glycosylase and AP-lyase activities in AlkA-like DNA glycosylases.",
+      "first_author": "Qian Jia",
+      "doi": "10.1126/sciadv.aei4014"
+    },
+    "doi:10.1016/j.biotechadv.2026.109140": {
+      "issue_date": "2026-12-21",
+      "title": "Yeast suicide systems for industrial biotechnology: designing containment and process control as one trade-off.",
+      "first_author": "Yuchen Xie",
+      "doi": "10.1016/j.biotechadv.2026.109140"
+    },
+    "doi:10.3389/fbioe.2026.2021700": {
+      "issue_date": "2026-12-21",
+      "title": "<i>De novo</i> production of pelargonidin 3-<i>O</i>-glucoside from glucose by metabolic engineering of <i>Escherichia coli</i>.",
+      "first_author": "Shim K",
+      "doi": "10.3389/fbioe.2026.2021700"
+    },
+    "doi:10.1186/s12934-026-03147-y": {
+      "issue_date": "2026-12-21",
+      "title": "Metabolic impact of redox perturbations on recombinant protein production in Komagataella phaffii under methanolic growth conditions.",
+      "first_author": "Eric Antón",
+      "doi": "10.1186/s12934-026-03147-y"
+    },
+    "doi:10.3389/fbioe.2026.1921701": {
+      "issue_date": "2026-12-21",
+      "title": "Programmable synthetic engineering of adaptive microbial cell factories: from amide transforming enzymes to advanced biocatalytic systems.",
+      "first_author": "Fatima SW",
+      "doi": "10.3389/fbioe.2026.1921701"
+    },
+    "doi:10.1111/1541-4337.70611": {
+      "issue_date": "2026-12-21",
+      "title": "Upcycling Vegetable Waste Into Functional Food Ingredients via Synergistic Microbial Engineering and Artificial Intelligence.",
+      "first_author": "Sun J",
+      "doi": "10.1111/1541-4337.70611"
+    },
+    "doi:10.4014/jmb.2609.09038": {
+      "issue_date": "2026-12-21",
+      "title": "Engineering the Weimberg Pathway and Methylmalonyl-CoA Carboxyltransferase for 3-Hydroxypropionic Acid Production from Glucose and Xylose in",
+      "first_author": "Kyung Hyun Cho",
+      "doi": "10.4014/jmb.2609.09038"
+    },
+    "doi:10.1186/s13036-026-00742-w": {
+      "issue_date": "2026-12-21",
+      "title": "Development of a codon-optimised AUR1 selectable marker for genetic engineering of diverse yeast species.",
+      "first_author": "Wojdyła D",
+      "doi": "10.1186/s13036-026-00742-w"
     }
   }
 }

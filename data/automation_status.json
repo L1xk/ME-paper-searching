@@ -1,25 +1,27 @@
 {
   "version": 1,
   "last_check": {
-    "checked_at": "2026-12-20T16:45:25.196135+08:00",
-    "issue_date": "2026-12-20",
-    "period": "2026-W51",
-    "mode": "production",
-    "outcome": "already_delivered",
-    "trigger": "schedule",
-    "run_id": "50603518309",
-    "lock_source": "delivery_state"
-  },
-  "last_success": {
-    "checked_at": "2026-12-14T01:13:32.842512+08:00",
-    "issue_date": "2026-12-14",
-    "period": "2026-W51",
+    "checked_at": "2026-12-21T17:51:20.829609+08:00",
+    "issue_date": "2026-12-21",
+    "period": "2026-W52",
     "mode": "production",
     "outcome": "sent",
     "trigger": "schedule",
-    "run_id": "49135602012",
+    "run_id": "50772639569",
     "formal_count": 15,
     "review_count": 3,
-    "budget_cny": 0.454249
+    "budget_cny": 0.629461
+  },
+  "last_success": {
+    "checked_at": "2026-12-21T17:51:20.829609+08:00",
+    "issue_date": "2026-12-21",
+    "period": "2026-W52",
+    "mode": "production",
+    "outcome": "sent",
+    "trigger": "schedule",
+    "run_id": "50772639569",
+    "formal_count": 15,
+    "review_count": 3,
+    "budget_cny": 0.629461
   }
 }

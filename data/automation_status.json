@@ -1,13 +1,13 @@
 {
   "version": 1,
   "last_check": {
-    "checked_at": "2026-12-25T17:31:50.090316+08:00",
-    "issue_date": "2026-12-25",
+    "checked_at": "2026-12-26T17:06:47.159744+08:00",
+    "issue_date": "2026-12-26",
     "period": "2026-W52",
     "mode": "production",
     "outcome": "already_delivered",
     "trigger": "schedule",
-    "run_id": "51763416321",
+    "run_id": "51925879976",
     "lock_source": "delivery_state"
   },
   "last_success": {

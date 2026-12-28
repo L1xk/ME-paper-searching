@@ -1572,6 +1572,72 @@
       "title": "Development of a codon-optimised AUR1 selectable marker for genetic engineering of diverse yeast species.",
       "first_author": "Wojdyła D",
       "doi": "10.1186/s13036-026-00742-w"
+    },
+    "doi:10.1016/j.biortech.2026.136546": {
+      "issue_date": "2026-12-28",
+      "title": "Rational design of leucine zipper-targeting peptides for enhanced encapsulation ability for bacterial microcompartments and destined chemicals production.",
+      "first_author": "Ruoshi Luo",
+      "doi": "10.1016/j.biortech.2026.136546"
+    },
+    "doi:10.1016/j.ymben.2026.102602": {
+      "issue_date": "2026-12-28",
+      "title": "A genome-mined and engineered promoter-5'UTR toolkit enables programmable metabolic regulation for multi-product biosynthesis in Bacillus amyloliquefaciens.",
+      "first_author": "Yibin Qiu",
+      "doi": "10.1016/j.ymben.2026.102602"
+    },
+    "doi:10.1073/pnas.2617054123": {
+      "issue_date": "2026-12-28",
+      "title": "The role of ribosome hibernation factors on physiology and bioproduction: Beyond ribosomal dormancy.",
+      "first_author": "Jair Díaz-Ramírez",
+      "doi": "10.1073/pnas.2617054123"
+    },
+    "doi:10.1016/j.ymben.2026.102604": {
+      "issue_date": "2026-12-28",
+      "title": "Improving organic acid yields in Pichia kudriavzevii with resource balance analysis.",
+      "first_author": "Eric J Mooney",
+      "doi": "10.1016/j.ymben.2026.102604"
+    },
+    "doi:10.1016/j.biotechadv.2026.109146": {
+      "issue_date": "2026-12-28",
+      "title": "Metabolic reprogramming of engineered bacteria for high-level production of flavonoids.",
+      "first_author": "Song-Ao Cao",
+      "doi": "10.1016/j.biotechadv.2026.109146"
+    },
+    "doi:10.1016/j.biortech.2026.136544": {
+      "issue_date": "2026-12-28",
+      "title": "Engineering Yarrowia lipolytica for astaxanthin production from mixed glucose and xylose.",
+      "first_author": "Jin Zhang",
+      "doi": "10.1016/j.biortech.2026.136544"
+    },
+    "doi:10.1002/jobm.70180": {
+      "issue_date": "2026-12-28",
+      "title": "Microbial Enzyme Production: Critical Bottlenecks and Integrated Engineering Solutions.",
+      "first_author": "Maji P",
+      "doi": "10.1002/jobm.70180"
+    },
+    "doi:10.1016/j.tibtech.2026.12.005": {
+      "issue_date": "2026-12-28",
+      "title": "Designing electrocatalysis for microbial food production.",
+      "first_author": "Daniel Y Yoo",
+      "doi": "10.1016/j.tibtech.2026.12.005"
+    },
+    "doi:10.1021/jacs.6c04842": {
+      "issue_date": "2026-12-28",
+      "title": "Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA.",
+      "first_author": "Priyanka Mishra",
+      "doi": "10.1021/jacs.6c04842"
+    },
+    "doi:10.1186/s40643-026-01148-8": {
+      "issue_date": "2026-12-28",
+      "title": "Harnessing engineered laccase and functional carrier materials for efficient dye degradation: From mechanism to application.",
+      "first_author": "Zhang Y",
+      "doi": "10.1186/s40643-026-01148-8"
+    },
+    "doi:10.1021/acsnano.6c16447": {
+      "issue_date": "2026-12-28",
+      "title": "A Programmable Probiotic Platform for Self-Amplifying Protein Delivery in Solid Tumors.",
+      "first_author": "Audrey Van Heest",
+      "doi": "10.1021/acsnano.6c16447"
     }
   }
 }
